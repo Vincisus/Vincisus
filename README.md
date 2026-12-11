@@ -1,23 +1,34 @@
 <p align="center">
-  <img src="media/banner.svg" width="100%" alt="Vincisus: app gratuite per Windows, con il codice aperto">
+  <img src="media/banner.svg" width="100%" alt="Vincisus: app gratuite per Windows e iPad, con il codice aperto">
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-0a0a0a?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/C%23-0a0a0a?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/Swift-0a0a0a?style=for-the-badge&logo=swift&logoColor=white" alt="Swift">
+  <img src="https://img.shields.io/badge/C%2B%2B-0a0a0a?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/TypeScript-0a0a0a?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/HTML%20%C2%B7%20CSS-0a0a0a?style=for-the-badge&logo=html5&logoColor=white" alt="HTML e CSS">
   <img src="https://img.shields.io/badge/Windows-0a0a0a?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows">
+  <img src="https://img.shields.io/badge/iPadOS-0a0a0a?style=for-the-badge&logo=apple&logoColor=white" alt="iPadOS">
 </p>
 
 <p align="center">
-  Scrivo programmi per Windows che si scaricano, si aprono e funzionano: un installer o un solo <code>.exe</code>,<br>
-  una guida passo passo in italiano, niente abbonamenti. Il codice di ognuno è qui, aperto.
+  Scrivo programmi per Windows e iPad che si scaricano, si aprono e funzionano: un installer, un solo <code>.exe</code>,<br>
+  un'app da installare in pochi passi. Una guida passo passo in italiano, niente abbonamenti.<br>
+  Il codice di ognuno è qui, aperto.
 </p>
 
 <br>
 
 ## Progetti
+
+<a href="https://github.com/Vincisus/CaptureCam"><img src="media/capturecam.svg" width="100%" alt="Capture Cam"></a>
+
+**[Capture Cam](https://github.com/Vincisus/CaptureCam)** · L'iPad fa da secondo schermo del PC con la capture card e, nello stesso momento, da webcam per Windows via Wi‑Fi.
+<br>Swift · AVFoundation · C++ · Media Foundation &nbsp;·&nbsp; [**Scarica per iPad e PC**](https://github.com/Vincisus/CaptureCam/releases/latest)
+
+<br>
 
 <a href="https://github.com/Vincisus/ClipTale"><img src="media/cliptale.svg" width="100%" alt="ClipTale"></a>
 
