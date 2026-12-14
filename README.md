@@ -11,6 +11,7 @@
   <img src="https://img.shields.io/badge/HTML%20%C2%B7%20CSS-0a0a0a?style=for-the-badge&logo=html5&logoColor=white" alt="HTML e CSS">
   <img src="https://img.shields.io/badge/Windows-0a0a0a?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows">
   <img src="https://img.shields.io/badge/iPadOS-0a0a0a?style=for-the-badge&logo=apple&logoColor=white" alt="iPadOS">
+  <img src="https://img.shields.io/badge/Linux-0a0a0a?style=for-the-badge&logo=linux&logoColor=white" alt="Linux">
 </p>
 
 <p align="center">
@@ -22,6 +23,13 @@
 <br>
 
 ## Progetti
+
+<a href="https://github.com/Vincisus/Monitor-Basalt-CMD"><img src="media/basaltcmd.svg" width="100%" alt="Monitor Basalt CMD"></a>
+
+**[Monitor Basalt CMD](https://github.com/Vincisus/Monitor-Basalt-CMD)** · Il monitor di [Basalt](https://github.com/jesdga95/basalt) dentro il terminale: tok/s, esperti in VRAM, scheda video, log e benchmark, con un doppio clic.
+<br>Python · scritto da Qwen4 35B in locale &nbsp;·&nbsp; [**Scarica per Windows, Linux e macOS**](https://github.com/Vincisus/Monitor-Basalt-CMD/releases/latest/download/Monitor-Basalt-CMD.zip)
+
+<br>
 
 <a href="https://github.com/Vincisus/CaptureCam"><img src="media/capturecam.svg" width="100%" alt="Capture Cam"></a>
 
